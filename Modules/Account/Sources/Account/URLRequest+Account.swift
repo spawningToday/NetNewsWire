@@ -57,6 +57,8 @@ public extension URLRequest {
 			setValue(auth, forHTTPHeaderField: HTTPRequestHeader.authorization)
 		case .minifluxAPIToken:
 			setValue(credentials.secret, forHTTPHeaderField: HTTPRequestHeader.minifluxAuthToken)
+		case .readerBackendJWT:
+			setValue("Bearer \(credentials.secret)", forHTTPHeaderField: HTTPRequestHeader.authorization)
 		case .oauthAccessToken:
 			let auth = "OAuth \(credentials.secret)"
 			setValue(auth, forHTTPHeaderField: "Authorization")

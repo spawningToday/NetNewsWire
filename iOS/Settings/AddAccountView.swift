@@ -66,7 +66,7 @@ struct AddAccountView: View {
 			case .web:
 				return [.bazQux, .feedbin, .feedly, .inoreader, .newsBlur, .theOldReader]
 			case .selfhosted:
-				return [.freshRSS, .miniflux]
+				return [.freshRSS, .miniflux, .readerBackend]
 			}
 		}
 	}
@@ -102,6 +102,8 @@ struct AddAccountView: View {
 				CloudKitAccountView(didAddAccount: didAddAccount)
 			case .miniflux:
 				MinifluxAccountView(account: nil, didAddAccount: didAddAccount)
+			case .readerBackend:
+				ReaderBackendAccountView(account: nil, didAddAccount: didAddAccount)
 			default:
 				CredentialsAccountView(accountType: sheet.accountType, account: nil, didAddAccount: didAddAccount)
 			}

@@ -60,6 +60,7 @@ public enum CredentialsType: String, CaseIterable, Sendable {
 	case readerAPIKey = "readerAPIKey"
 	case minifluxBasic = "minifluxBasic"
 	case minifluxAPIToken = "minifluxAPIToken"
+	case readerBackendJWT = "readerBackendJWT"
 	case oauthAccessToken = "oauthAccessToken"
 	case oauthAccessTokenSecret = "oauthAccessTokenSecret"
 	case oauthRefreshToken = "oauthRefreshToken"

@@ -263,3 +263,61 @@ a.footnote {
 		transition-duration: 0.01ms;
 	}
 }
+
+/* Fediverse: content warning, boost indicator, author handle */
+
+.nnw-fedi-cw {
+	margin-bottom: 1em;
+	border: 1px solid rgba(128, 128, 128, 0.3);
+	border-radius: 0.5em;
+	overflow: hidden;
+}
+
+.nnw-fedi-cw summary {
+	padding: 0.75em 1em;
+	cursor: pointer;
+	font-weight: 600;
+	font-size: 0.9em;
+	background: rgba(128, 128, 128, 0.08);
+}
+
+.nnw-fedi-cw-body {
+	padding: 0.75em 1em;
+}
+
+.nnw-fedi-boost {
+	display: flex;
+	align-items: center;
+	gap: 0.4em;
+	padding: 0.5em 0.75em;
+	margin-bottom: 0.75em;
+	font-size: 0.85em;
+	color: rgba(128, 128, 128, 0.85);
+	border-left: 3px solid rgba(128, 128, 128, 0.3);
+}
+
+.nnw-fedi-boost-icon::before {
+	content: "\1F501";
+}
+
+.nnw-fedi-handle {
+	display: inline-block;
+	font-size: 0.8em;
+	padding: 0.15em 0.5em;
+	border-radius: 0.3em;
+	background: rgba(128, 128, 128, 0.1);
+	color: rgba(128, 128, 128, 0.9);
+	font-family: ui-monospace, monospace;
+	margin-left: 0.3em;
+	vertical-align: middle;
+}
+
+.nnw-fedi-reply {
+	margin-top: 0.75em;
+	font-size: 0.85em;
+	color: rgba(128, 128, 128, 0.85);
+}
+
+.nnw-fedi-reply a {
+	color: inherit;
+}

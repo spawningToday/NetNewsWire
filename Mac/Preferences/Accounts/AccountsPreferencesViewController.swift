@@ -206,6 +206,9 @@ extension AccountsPreferencesViewController: AccountsPreferencesAddAccountDelega
 			let accountsMinifluxWindowController = AccountsMinifluxWindowController()
 			addAccountWindowController = accountsMinifluxWindowController
 			accountsMinifluxWindowController.runSheetOnWindow(window)
+
+		case .readerBackend:
+			break // Reader Backend account setup not yet implemented for macOS.
 		}
 	}
 

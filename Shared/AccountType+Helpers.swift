@@ -42,6 +42,8 @@ extension AccountType {
 			return .systemIndigo
 		case .theOldReader:
 			return .systemPink
+		case .readerBackend:
+			return .systemCyan
 		}
 	}
 	#else
@@ -67,6 +69,8 @@ extension AccountType {
 			return .indigo
 		case .theOldReader:
 			return .pink
+		case .readerBackend:
+			return .cyan
 		}
 	}
 	#endif
@@ -103,6 +107,8 @@ extension AccountType {
 			return Image("accountNewsBlur")
 		case .theOldReader:
 			return Image("accountTheOldReader")
+		case .readerBackend:
+			return Image(systemName: "book.and.wrench")
 		}
 	}
 

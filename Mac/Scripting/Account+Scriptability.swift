@@ -232,6 +232,8 @@ import RSCore
 			osType = "Tord"
 		case .miniflux:
 			osType = "Mnfx"
+		case .readerBackend:
+			osType = "Rdbk"
 		}
 		return osType.fourCharCode
 	}

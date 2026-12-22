@@ -49,6 +49,7 @@ nonisolated public enum AccountType: Int, Codable, Sendable {
 	case bazQux = 22
 	case theOldReader = 23
 	case miniflux = 24
+	case readerBackend = 25
 
 	public var isDeveloperRestricted: Bool {
 		return self == .cloudKit || self == .feedbin || self == .feedly || self == .inoreader
@@ -77,6 +78,8 @@ nonisolated public enum AccountType: Int, Codable, Sendable {
 			return NSLocalizedString("The Old Reader", comment: "Account name")
 		case .miniflux:
 			return "Miniflux"
+		case .readerBackend:
+			return "Reader"
 		}
 	}
 }
@@ -318,6 +321,8 @@ public enum FetchType {
 			self.delegate = ReaderAPIAccountDelegate(dataFolder: dataFolder, variant: .theOldReader)
 		case .miniflux:
 			self.delegate = MinifluxAccountDelegate(dataFolder: dataFolder)
+		case .readerBackend:
+			self.delegate = ReaderBackendAccountDelegate(dataFolder: dataFolder)
 		}
 
 		self.accountID = accountID
@@ -418,6 +423,8 @@ public enum FetchType {
 				return try await ReaderAPIAccountDelegate.validateCredentials(credentials: credentials, endpoint: endpoint)
 			case .miniflux:
 				return try await MinifluxAccountDelegate.validateCredentials(credentials: credentials, endpoint: endpoint)
+			case .readerBackend:
+				return try await ReaderBackendAccountDelegate.validateCredentials(credentials: credentials, endpoint: endpoint)
 			default:
 				return nil
 			}

@@ -32,6 +32,7 @@ struct Assets {
 		static var accountInoreader: RSImage { RSImage(named: "accountInoreader")! }
 		static var accountMiniflux: RSImage { RSImage(named: "accountMiniflux")! }
 		static var accountNewsBlur: RSImage { RSImage(named: "accountNewsBlur")! }
+		static var accountReaderBackend: RSImage { RSImage(named: "accountReaderBackend") ?? RSImage(symbol: "book.pages")! }
 		static var accountTheOldReader: RSImage { RSImage(named: "accountTheOldReader")! }
 
 		static let starOpen = RSImage(symbol: "star")!
@@ -186,6 +187,8 @@ struct Assets {
 			return Assets.Images.accountNewsBlur
 		case .theOldReader:
 			return Assets.Images.accountTheOldReader
+		case .readerBackend:
+			return Assets.Images.accountReaderBackend
 		}
 	}
 
